@@ -202,4 +202,4 @@ This repository serves as the official landing page for Corel AfterShot Pro. The
 **Get the most recent version of Corel AfterShot Pro today!**
 
 ---
-**Last updated:** 2026-12-04 09:29:39 UTC
+**Last updated:** 2026-12-04 18:44:21 UTC
